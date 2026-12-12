@@ -5,7 +5,7 @@ title: Huisregels en boekingsvoorwaarden
 description: Lees de huisregels en boekingsvoorwaarden van Banya 163, inclusief betaling en annuleren.
 ---
 
-# Huisregels en boekingsvoorwaarden Banya 163
+# Huisregels en boekingsvoorwaarden
 
 Fijn dat je bij ons komt logeren. Banya 163 staat op Bospark Stille Wille in Meijel en is gemaakt om tot rust te komen. Met het plaatsen van een boeking ga je akkoord met onderstaande huisregels en boekingsvoorwaarden.
 

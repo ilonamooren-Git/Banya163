@@ -167,8 +167,45 @@ textarea.input { border-radius: var(--radius-md); resize: vertical; min-height: 
 /* — boeken — */
 .smoobu-box { background: var(--color-neutral-100); border-radius: var(--radius-lg); padding: 32px; box-shadow: var(--shadow-sm); }
 .smoobu-box h2 { font-size: 26px; margin: 0 0 6px; }
+.smoobu-calendar :is(.singleCalendarWidget, .multiCalendarWidget) {
+  background: transparent !important;
+  font-family: inherit !important;
+  color: #3b3a36 !important;
+}
+.smoobu-calendar .multiCalendarWidget .singleCalendarWidget tbody td {
+  background: #dce8d2 !important;
+  color: #2f4a2a !important;
+  border: 2px solid #f7f4ee !important;
+}
+.smoobu-calendar .multiCalendarWidget .singleCalendarWidget tbody td.normal {
+  background: #f0c4bc !important;
+  color: #8a3b30 !important;
+  text-decoration: line-through;
+}
+.smoobu-calendar .multiCalendarWidget .singleCalendarWidget tbody td.arrival {
+  background: linear-gradient(135deg, #dce8d2 50%, #f0c4bc 50%) !important;
+}
+.smoobu-calendar .multiCalendarWidget .singleCalendarWidget tbody td.departure {
+  background: linear-gradient(135deg, #f0c4bc 50%, #dce8d2 50%) !important;
+}
+.smoobu-calendar .multiCalendarWidget .singleCalendarWidget tbody td:empty {
+  background: transparent !important;
+}
+.smoobu-calendar .multiCalendarWidget .singleCalendarWidget tbody td.current-day {
+  border: 2px solid #3b3a36 !important;
+}
+.smoobu-calendar .multiCalendarWidget .singleCalendarWidget h2 {
+  font-family: inherit !important;
+  text-transform: none !important;
+}
+.smoobu-calendar .singleCalendarWidget :is(.btn-prev, .btn-next) {
+  background-color: #3b3a36 !important;
+}
+.smoobu-calendar .singleCalendarWidget :is(.btn-prev, .btn-next) img { filter: invert(1); }
+.smoobu-book-heading { font-size: 22px; margin-top: 28px; }
 .smoobu-frame { border-radius: var(--radius-md); overflow: hidden; background: #fff; }
 .smoobu-frame iframe { width: 100% !important; border: 0; }
+.smoobu-book-link { margin: 16px 0 0; }
 .smoobu-todo { min-height: 260px; border: 2px dashed var(--color-neutral-400); border-radius: var(--radius-md); display: flex;
   flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; padding: 32px; color: var(--color-neutral-700); }
 .facts-row { padding: 36px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; }
