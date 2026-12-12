@@ -21,8 +21,8 @@ De website wordt gebouwd vanuit de map `banya163/`. Het CMS gebruikt de `.pages.
 
 ## Smoobu
 
-- Kalender: `_includes/smoobu-kalender.njk` (staat erin).
-- Boekformulier: `_includes/smoobu-boeken.njk` — vervang de inhoud door de code uit Smoobu (*Booking Engine → Embed in Website*).
+- De beschikbaarheidspagina toont de Smoobu-kalender uit `_includes/smoobu-kalender.njk` en daaronder de boekingsmodule uit `_includes/smoobu-boeken.njk`.
+- De link onder de module in `pages/boeken.njk` opent de rechtstreekse Smoobu-boekingspagina als het formulier niet laadt.
 - Prijzen, beschikbaarheid en minimaal verblijf beheer je in Smoobu; de tarieventabel op de site is alleen een indicatie.
 
 ## Lokaal bekijken (optioneel)
