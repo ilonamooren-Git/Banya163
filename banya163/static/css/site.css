@@ -116,6 +116,7 @@ textarea.input { border-radius: var(--radius-md); resize: vertical; min-height: 
 .split.center { align-items: center; }
 .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
 .grid-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.garden-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .stack { display: grid; gap: 16px; }
 .panel { background: var(--color-neutral-100); border-radius: var(--radius-lg); }
@@ -256,7 +257,7 @@ details p { margin: 12px 0 0; color: var(--color-neutral-800); }
 }
 @media (max-width: 560px) {
   .cta, .contact, .facts-row, .smoobu-box { padding: 28px 22px; }
-  .pair { grid-template-columns: 1fr; }
+  .pair, .garden-photos { grid-template-columns: 1fr; }
   .wide { grid-column: auto !important; }
 }
 @media (prefers-reduced-motion: reduce) { .page { animation: none; } }

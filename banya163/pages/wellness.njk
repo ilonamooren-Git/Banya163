@@ -33,7 +33,7 @@ eleventyComputed:
   <section class="block">
     <h2 class="h2-page">{{ d.garden.title }}</h2>
     <div class="measure-wide">{{ d.garden.text | paras | safe }}</div>
-    <div class="grid-photos" style="margin-top: 24px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+    <div class="grid-photos garden-photos" style="margin-top: 24px;">
       {%- for m in d.garden.images %}<div style="height: 320px;">{{ photo(m.image, m.alt) }}</div>{% endfor %}
     </div>
   </section>
