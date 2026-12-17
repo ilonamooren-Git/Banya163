@@ -36,16 +36,16 @@
     "text": "De woonkamer draait om de pelletkachel. Zitbank, leesstoel, wifi en genoeg dekentjes. Het is een echt houten huisje: knus en warm ingericht, en het kraakt en piept af en toe. Naast de pelletkachel is er een airco om te koelen én te verwarmen. Daarnaast staan er ook verschillende losse radiatoren om in de winterdagen bijvoorbeeld de slaapkamers extra te verwamen.",
     "images": [
       {
-        "image": "",
-        "alt": "Woonkamer"
+        "image": "/images/woonkamer-zitbank.jpg",
+        "alt": "Zitbank met kussens naast het raam in de woonkamer"
       },
       {
-        "image": "",
-        "alt": "Pelletkachel"
+        "image": "/images/pelletkachel-woonkamer.jpg",
+        "alt": "Brandende pelletkachel naast de eethoek"
       },
       {
-        "image": "",
-        "alt": "Badkamer"
+        "image": "/images/pelletkachel-detail.jpg",
+        "alt": "Brandende pelletkachel met een mand en bijzettafel"
       }
     ]
   }
