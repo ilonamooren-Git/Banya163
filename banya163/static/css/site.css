@@ -117,8 +117,12 @@ textarea.input { border-radius: var(--radius-md); resize: vertical; min-height: 
 .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
 .grid-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
 .wellness-cover { height: 440px; margin-top: 36px; }
-.wellness-features { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
-.wellness-photos > div { height: 260px; }
+.wellness-features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; }
+.wellness-feature { overflow: hidden; }
+.wellness-feature-photo { aspect-ratio: 16 / 9; }
+.wellness-feature-photo img { border-radius: 0; }
+.wellness-feature-copy { padding: clamp(20px, 3vw, 34px); }
+.wellness-feature-copy p:last-child { margin-bottom: 0; }
 .garden-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 24px; }
 .garden-photos > div { height: 320px; }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
@@ -263,7 +267,6 @@ details p { margin: 12px 0 0; color: var(--color-neutral-800); }
   .cta, .contact, .facts-row, .smoobu-box { padding: 28px 22px; }
   .pair, .garden-photos { grid-template-columns: 1fr; }
   .wellness-cover { height: auto; aspect-ratio: 358 / 440; max-height: 440px; }
-  .wellness-photos > div { height: auto; aspect-ratio: 358 / 260; max-height: 260px; }
   .garden-photos > div { height: auto; aspect-ratio: 358 / 320; max-height: 320px; }
   .wide { grid-column: auto !important; }
 }

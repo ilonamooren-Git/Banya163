@@ -12,18 +12,17 @@ eleventyComputed:
   <p class="lead">{{ d.intro }}</p>
   <div class="wellness-cover">{{ photo(d.hero_image, d.hero_alt) }}</div>
 
-  <section class="block split wellness-features">
-    <div class="measure">
-      <h2 class="h2-page">{{ d.sauna.title }}</h2>
-      {{ d.sauna.text | paras | safe }}
-      <h2 class="h2-page" style="margin-top: 32px;">{{ d.hottub.title }}</h2>
-      {{ d.hottub.text | paras | safe }}
-    </div>
-    <div class="stack wellness-photos">
-      <div>{{ photo(d.sauna.image, d.sauna.image_alt) }}</div>
-      <div>{{ photo(d.hottub.image, d.hottub.image_alt) }}</div>
-    </div>
-  </section>
+  <div class="block wellness-features">
+    {% for feature in [d.sauna, d.hottub] %}
+    <section class="panel wellness-feature">
+      <div class="wellness-feature-photo">{{ photo(feature.image, feature.image_alt) }}</div>
+      <div class="wellness-feature-copy">
+        <h2 class="h2-page">{{ feature.title }}</h2>
+        {{ feature.text | paras | safe }}
+      </div>
+    </section>
+    {% endfor %}
+  </div>
 
   <section class="block-sm panel" style="padding: 30px 34px; max-width: 760px;">
     <h3 style="font-size: 24px;">{{ d.bbq.title }}</h3>
