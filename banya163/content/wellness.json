@@ -1,19 +1,19 @@
 {
   "title": "Wellness & tuin",
   "intro": "De tuin is het tweede huis. Een barrelsauna tussen de struiken, een hottub op een warmtepomp, en genoeg hoeken om te verdwijnen met een boek.",
-  "hero_image": "/images/hottub-avond.jpg",
-  "hero_alt": "Hottub in de avond",
+  "hero_image": "/images/hottub-in-de-bostuin.jpg",
+  "hero_alt": "Houten hottub tussen de planten en bomen in de bostuin",
   "sauna": {
     "title": "Barrelsauna",
-    "text": "Een houten barrelsauna met zicht op de tuin. Wij zetten hem voor je aan de dag van aankomst; daarna stook je zelf op wanneer je wilt.",
-    "image": "/images/barrelsauna.jpg",
-    "image_alt": "Barrelsauna"
+    "text": "Een houten barrelsauna met zicht op de tuin. De sauna heeft een elektrische kachel en is in circa 45 min. op temperatuur.",
+    "image": "/images/wellness-barrelsauna.jpg",
+    "image_alt": "Houten barrelsauna tussen de bomen met lichtjes erboven"
   },
   "hottub": {
     "title": "Hottub",
-    "text": "De hottub staat op het terras achter het huisje en wordt verwarmd op basis van een warmtepomp. Opwarmen duurt een paar uur, dus zet hem 's ochtends aan en zak er 's avonds in, onder de sterren.\n\nWe hadden de beleving graag compleet gemaakt met een houtgestookte hottub, maar vanwege de veiligheid en de droogte in de zomermaanden is dat onverantwoord en op het park niet toegestaan.",
-    "image": "",
-    "image_alt": "Hottub van dichtbij"
+    "text": "De hottub staat op het terras achter het huisje en wordt verwarmd op basis van een warmtepomp, om energie te besparen staat deze Hottub ingesteld op een standaard aangename temperatuur.",
+    "image": "/images/hottub-borrelend-water.jpg",
+    "image_alt": "Borrelend water in de hottub van dichtbij"
   },
   "bbq": {
     "title": "Elektrische BBQ",
@@ -21,19 +21,23 @@
   },
   "garden": {
     "title": "De bostuin",
-    "text": "Aangelegd met vaste planten, grassen en veel schaduw. Achterin staat een hek dat uitkomt op het bospad — je bent binnen een minuut tussen de bomen.",
+    "text": "Aangelegd met vaste planten, grassen en veel schaduw. Naast de vele zitjes rondom het huisje, staat er ook een tuinhuis met veranda in de tuin waar je altijd lekker droog kan loungen.",
     "images": [
       {
-        "image": "/images/bostuin.jpg",
-        "alt": "De tuin"
+        "image": "/images/bostuin-veranda.jpg",
+        "alt": "Slingerend tuinpad langs de veranda en de borders"
       },
       {
-        "image": "",
-        "alt": "Terras / loungehoek"
+        "image": "/images/veranda-loungehoek.jpg",
+        "alt": "Twee lichte loungestoelen op de veranda naast openslaande deuren"
       },
       {
-        "image": "",
-        "alt": "Het hek naar het bospad"
+        "image": "/images/terrastafel-veranda.jpg",
+        "alt": "Rotan stoelen en een ronde tafel op de veranda"
+      },
+      {
+        "image": "/images/tuin-boeddhabeeld.jpg",
+        "alt": "Boeddhabeeld in de tuin met lichtjes op de achtergrond"
       }
     ]
   }

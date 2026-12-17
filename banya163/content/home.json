@@ -3,8 +3,8 @@
     "label": "Boshuisje · Wellness · De Groote Peel",
     "title": "Onthaasten tussen de bomen",
     "text": "Een houten huisje voor vier, met barrelsauna, hottub en een bostuin die zo overloopt in het wandelpad. Honden zijn hier net zo welkom als jij.",
-    "image": "/images/veranda-avond.jpg",
-    "image_alt": "De veranda in de avond",
+    "image": "/images/huisje-entree.jpg",
+    "image_alt": "Het houten huisje tussen de bomen met verlichte entree",
     "button_primary": "Bekijk beschikbaarheid",
     "button_secondary": "Het huisje"
   },
@@ -39,9 +39,10 @@
       "Rust",
       "Huisdieren welkom"
     ],
-    "image_1_alt": "Interieur met pelletkachel",
-    "image_2": "/images/bostuin.jpg",
-    "image_2_alt": "De bostuin"
+    "image_1": "/images/slaapkamer-deuropening.jpg",
+    "image_1_alt": "Doorkijkje vanuit de deuropening naar de houten slaapkamer",
+    "image_2": "/images/terrastafel-veranda.jpg",
+    "image_2_alt": "Ronde tafel en rotan stoelen op de veranda"
   },
   "features": {
     "title": "Wat je hier vindt",
@@ -49,15 +50,16 @@
       {
         "title": "Sauna & hottub",
         "text": "Stook de barrelsauna op en laat de hottub warmlopen. Tussendoor afkoelen in de buitenlucht, met alleen de bomen als publiek.",
-        "image": "/images/barrelsauna.jpg",
-        "image_alt": "Barrelsauna in de avond",
+        "image": "/images/veranda-met-zicht-op-sauna.jpg",
+        "image_alt": "Overdekte veranda met rotan stoelen en de barrelsauna op de achtergrond",
         "link_text": "Naar wellness & tuin →",
         "link": "/wellness/"
       },
       {
         "title": "Luxe keuken",
         "text": "Een grote SMEG-oven, goed gereedschap en ruimte om samen te koken. Boodschappen haal je in het dorp, de rest van de avond duurt vanzelf lang.",
-        "image_alt": "De SMEG-keuken",
+        "image": "/images/keuken-spoelbak.jpg",
+        "image_alt": "Betegelde spoelbak in het keukenblad naast het raam",
         "link_text": "Naar het huisje →",
         "link": "/het-huisje/"
       },
@@ -74,29 +76,32 @@
   "dog": {
     "title": "Ook je hond komt hier tot rust",
     "text": "Huisdieren zijn van harte welkom. De tuin is volledig omheind, bij de deur staan een bak en een handdoek klaar, en het bospad begint letterlijk achter het hek.\n\nWe vragen alleen: niet op de bank en niet alleen in het huisje achterlaten.",
-    "image_alt": "Hond op de veranda"
+    "image": "/images/hond-bij-verandadeur.jpg",
+    "image_alt": "Bruine hond op de veranda kijkt door het glas van de houten deur naar binnen"
   },
   "about": {
     "title": "Wie wij zijn",
-    "text": "Wij zijn Nick en Ilona, de eigenaren van Banya 163. Toen we het houten huisje kochten, stond alleen de basis er nog maar. Met veel liefde hebben we het helemaal afgemaakt, de tuin aangelegd, een groot tuinhuis met veranda geplaatst, en zelfs de sauna zelf gebouwd. We hebben er een plek van gemaakt waar we zelf het liefst de rust opzoeken en even kunnen onthaasten. \n\nAlles hier is met zorg ingericht, van de keuken tot de planten in de tuin. We hopen dat jij je hier net zo thuis voelt als wij. Kom je aan, dan is het huisje warm. Heb je een vraag, dan zijn we dichtbij.",
-    "image_alt": "Foto van ons samen"
+    "text": "Wij zijn Nick en Ilona, de eigenaren van Banya 163. Toen we het houten huisje kochten, stond alleen de basis er nog maar. Met veel liefde hebben we het helemaal afgemaakt, de tuin aangelegd, een groot tuinhuis met veranda geplaatst, en zelfs de sauna zelf gebouwd. We hebben er een plek van gemaakt waar we zelf het liefst de rust opzoeken en even kunnen onthaasten. \n\nAlles hier is met zorg ingericht, van de keuken tot de planten in de tuin. We hopen dat jij je hier net zo thuis voelt als wij. Kom je aan, dan is het huisje warm. Heb je een vraag, dan zijn we dichtbij."
   },
   "mood": {
     "title": "Sfeer",
     "subtitle": "Een indruk van het huisje, de tuin en de Peel.",
     "images": [
       {
-        "image": "/images/hottub-avond.jpg",
-        "alt": "Banya 163"
+        "image": "/images/sfeer-huisje-veranda.jpg",
+        "alt": "Het houten huisje en de overdekte veranda tussen de bomen"
       },
       {
-        "alt": "Sfeerbeeld"
+        "image": "/images/sfeer-slaapkamer-tweepersoonsbed.jpg",
+        "alt": "Tweepersoonsbed in de houten slaapkamer"
       },
       {
-        "alt": "Sfeerbeeld"
+        "image": "/images/barrelsauna-tussen-de-bomen.jpg",
+        "alt": "Houten barrelsauna tussen de bomen, met siergrassen op de voorgrond"
       },
       {
-        "alt": "Sfeerbeeld"
+        "image": "/images/slaapkamer-twee-bedden.jpg",
+        "alt": "Twee eenpersoonsbedden naast elkaar bij de slaapkamerramen"
       }
     ],
     "button": "Alle foto's bekijken"

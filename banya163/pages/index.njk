@@ -4,7 +4,7 @@ permalink: /
 ---
 {% from "macros.njk" import photo %}
 {% set h = home %}
-<main>
+<main class="home-page">
   <section class="hero">
     <img src="{{ h.hero.image }}" alt="{{ h.hero.image_alt }}" loading="eager" fetchpriority="high" sizes="100vw">
     <div class="hero-inner">
@@ -62,10 +62,9 @@ permalink: /
     </div>
   </section>
 
-  <section class="sec split center" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
-    <div style="height: 320px;">{{ photo(h.about.image, h.about.image_alt) }}</div>
-    <div class="measure">
-      <h2 class="h2" style="margin-bottom: 16px;">{{ h.about.title }}</h2>
+  <section class="sec" aria-labelledby="home-about-title">
+    <div class="home-about-copy">
+      <h2 class="h2" id="home-about-title">{{ h.about.title }}</h2>
       {{ h.about.text | paras | safe }}
     </div>
   </section>
