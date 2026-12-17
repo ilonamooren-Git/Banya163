@@ -11,7 +11,7 @@
   },
   "hottub": {
     "title": "Hottub",
-    "text": "De hottub staat op het terras achter het huisje en wordt verwarmd op basis van een warmtepomp. Opwarmen duurt een paar uur, dus zet hem 's ochtends aan en zak er 's avonds in, onder de sterren.\n\nWe hadden de beleving graag compleet gemaakt met een houtgestookte hottub, maar vanwege de veiligheid en de droogte in de zomermaanden is dat onverantwoord en op het park niet toegestaan.",
+    "text": "De hottub staat op het terras achter het huisje en wordt verwarmd op basis van een warmtepomp, om energie te besparen staat deze Hottub ingesteld op een standaard temperatuur. Mocht je het liever iets warmer hebben, zet deze dan minimaal een uur van te voren omhoog en ook na het badderen weer omlaag.",
     "image": "/images/hottub-borrelend-water.jpg",
     "image_alt": "Borrelend water in de hottub van dichtbij"
   },
@@ -21,7 +21,7 @@
   },
   "garden": {
     "title": "De bostuin",
-    "text": "Aangelegd met vaste planten, grassen en veel schaduw. Achterin staat een hek dat uitkomt op het bospad — je bent binnen een minuut tussen de bomen.",
+    "text": "Aangelegd met vaste planten, grassen en veel schaduw. Naast de vele zitjes rondom het huisje, staat er ook een tuinhuis met veranda in de tuin waar je altijd lekker droog kan loungen.",
     "images": [
       {
         "image": "/images/bostuin-veranda.jpg",

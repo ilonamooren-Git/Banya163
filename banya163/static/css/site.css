@@ -116,7 +116,11 @@ textarea.input { border-radius: var(--radius-md); resize: vertical; min-height: 
 .split.center { align-items: center; }
 .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
 .grid-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
-.garden-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.wellness-cover { height: 440px; margin-top: 36px; }
+.wellness-features { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.wellness-photos > div { height: 260px; }
+.garden-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 24px; }
+.garden-photos > div { height: 320px; }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .stack { display: grid; gap: 16px; }
 .panel { background: var(--color-neutral-100); border-radius: var(--radius-lg); }
@@ -258,6 +262,9 @@ details p { margin: 12px 0 0; color: var(--color-neutral-800); }
 @media (max-width: 560px) {
   .cta, .contact, .facts-row, .smoobu-box { padding: 28px 22px; }
   .pair, .garden-photos { grid-template-columns: 1fr; }
+  .wellness-cover { height: auto; aspect-ratio: 358 / 440; max-height: 440px; }
+  .wellness-photos > div { height: auto; aspect-ratio: 358 / 260; max-height: 260px; }
+  .garden-photos > div { height: auto; aspect-ratio: 358 / 320; max-height: 320px; }
   .wide { grid-column: auto !important; }
 }
 @media (prefers-reduced-motion: reduce) { .page { animation: none; } }
