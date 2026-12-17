@@ -3,8 +3,8 @@
     "label": "Boshuisje · Wellness · De Groote Peel",
     "title": "Onthaasten tussen de bomen",
     "text": "Een houten huisje voor vier, met barrelsauna, hottub en een bostuin die zo overloopt in het wandelpad. Honden zijn hier net zo welkom als jij.",
-    "image": "/images/veranda-avond.jpg",
-    "image_alt": "De veranda in de avond",
+    "image": "/images/huisje-entree.jpg",
+    "image_alt": "Het houten huisje tussen de bomen met verlichte entree",
     "button_primary": "Bekijk beschikbaarheid",
     "button_secondary": "Het huisje"
   },
@@ -39,9 +39,10 @@
       "Rust",
       "Huisdieren welkom"
     ],
-    "image_1_alt": "Interieur met pelletkachel",
-    "image_2": "/images/bostuin.jpg",
-    "image_2_alt": "De bostuin"
+    "image_1": "/images/slaapkamer-deuropening.jpg",
+    "image_1_alt": "Doorkijkje vanuit de deuropening naar de houten slaapkamer",
+    "image_2": "/images/terrastafel-veranda.jpg",
+    "image_2_alt": "Ronde tafel en rotan stoelen op de veranda"
   },
   "features": {
     "title": "Wat je hier vindt",
@@ -49,15 +50,16 @@
       {
         "title": "Sauna & hottub",
         "text": "Stook de barrelsauna op en laat de hottub warmlopen. Tussendoor afkoelen in de buitenlucht, met alleen de bomen als publiek.",
-        "image": "/images/barrelsauna.jpg",
-        "image_alt": "Barrelsauna in de avond",
+        "image": "/images/wellness-barrelsauna.jpg",
+        "image_alt": "Houten barrelsauna tussen de bomen",
         "link_text": "Naar wellness & tuin →",
         "link": "/wellness/"
       },
       {
         "title": "Luxe keuken",
         "text": "Een grote SMEG-oven, goed gereedschap en ruimte om samen te koken. Boodschappen haal je in het dorp, de rest van de avond duurt vanzelf lang.",
-        "image_alt": "De SMEG-keuken",
+        "image": "/images/keuken-spoelbak.jpg",
+        "image_alt": "Betegelde spoelbak in het keukenblad naast het raam",
         "link_text": "Naar het huisje →",
         "link": "/het-huisje/"
       },
@@ -87,16 +89,19 @@
     "images": [
       {
         "image": "/images/hottub-avond.jpg",
-        "alt": "Banya 163"
+        "alt": "Verlichte hottub in de tuin in de avond"
       },
       {
-        "alt": "Sfeerbeeld"
+        "image": "/images/slaapkamer-linnen.jpg",
+        "alt": "Opmaak van de bedden met roze kussens in de houten slaapkamer"
       },
       {
-        "alt": "Sfeerbeeld"
+        "image": "/images/bostuin.jpg",
+        "alt": "De bostuin van Banya 163"
       },
       {
-        "alt": "Sfeerbeeld"
+        "image": "/images/slaapkamer-twee-bedden.jpg",
+        "alt": "Twee eenpersoonsbedden naast elkaar bij de slaapkamerramen"
       }
     ],
     "button": "Alle foto's bekijken"
