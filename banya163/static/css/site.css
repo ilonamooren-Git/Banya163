@@ -114,6 +114,10 @@ textarea.input { border-radius: var(--radius-md); resize: vertical; min-height: 
 .small-note { font-size: 13px; color: var(--color-neutral-600); margin-top: 14px; }
 .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px; align-items: start; }
 .split.center { align-items: center; }
+.home-page .split { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.home-about-copy { max-width: 671px; margin-inline: auto; }
+.home-about-copy .h2 { margin-bottom: 16px; }
+.home-about-copy p:last-child { margin-bottom: 0; }
 .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
 .grid-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
 .wellness-cover { height: 440px; margin-top: 36px; }
@@ -275,4 +279,7 @@ details p { margin: 12px 0 0; color: var(--color-neutral-800); }
 
 /* Het build-script verpakt foto's in <picture>; laat die de layout niet beïnvloeden. */
 picture { display: contents; }
-@media (max-width: 560px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 22px; } }
+@media (max-width: 560px) {
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 22px; }
+  .facts b { hyphens: auto; overflow-wrap: anywhere; }
+}
