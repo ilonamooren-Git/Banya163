@@ -62,6 +62,8 @@ a:hover { color: var(--color-accent-600); text-decoration: underline; }
 .tag { display: inline-flex; font-size: 13px; letter-spacing: 0.02em; padding: 4px 12px; border-radius: 999px; }
 .tag-green { background: var(--color-accent-2-100); color: var(--color-accent-2-800); }
 .tag-neutral { background: var(--color-neutral-100); color: var(--color-neutral-800); }
+.kitchen-tags { gap: 6px; }
+.kitchen-tags .tag { padding-inline: 10px; }
 
 .input { width: 100%; min-height: 44px; padding: 10px 16px; font: inherit; font-size: 15px; color: var(--color-text);
   background: var(--color-surface); border: 1px solid var(--color-divider); border-radius: 999px; }
