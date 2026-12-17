@@ -122,6 +122,7 @@ textarea.input { border-radius: var(--radius-md); resize: vertical; min-height: 
 .wellness-feature-photo { aspect-ratio: 16 / 9; }
 .wellness-feature-photo img { border-radius: 0; }
 .wellness-feature-copy { padding: clamp(20px, 3vw, 34px); }
+.wellness-feature-copy p { letter-spacing: -0.2px; }
 .wellness-feature-copy p:last-child { margin-bottom: 0; }
 .garden-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 24px; }
 .garden-photos > div { height: 320px; }
