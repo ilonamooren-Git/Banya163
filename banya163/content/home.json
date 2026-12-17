@@ -76,7 +76,8 @@
   "dog": {
     "title": "Ook je hond komt hier tot rust",
     "text": "Huisdieren zijn van harte welkom. De tuin is volledig omheind, bij de deur staan een bak en een handdoek klaar, en het bospad begint letterlijk achter het hek.\n\nWe vragen alleen: niet op de bank en niet alleen in het huisje achterlaten.",
-    "image_alt": "Hond op de veranda"
+    "image": "/images/hond-bij-verandadeur.jpg",
+    "image_alt": "Bruine hond op de veranda kijkt door het glas van de houten deur naar binnen"
   },
   "about": {
     "title": "Wie wij zijn",
