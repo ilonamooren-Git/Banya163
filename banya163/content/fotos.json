@@ -23,17 +23,17 @@
       "wide": false
     },
     {
-      "image": "",
+      "image": "/images/Keuken-met-SMEG.jpeg",
       "alt": "Keuken",
       "wide": false
     },
     {
-      "image": "",
+      "image": "/images/IMG_2261.jpg",
       "alt": "Slaapkamer",
       "wide": false
     },
     {
-      "image": "",
+      "image": "/images/4.png",
       "alt": "Woonkamer",
       "wide": false
     },
@@ -43,8 +43,8 @@
       "wide": true
     },
     {
-      "image": "",
-      "alt": "Hond in de tuin",
+      "image": "/images/Hond-veranda.jpeg",
+      "alt": "Hond op de veranda",
       "wide": false
     }
   ]
