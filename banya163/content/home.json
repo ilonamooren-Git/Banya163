@@ -107,24 +107,6 @@
     ],
     "button": "Alle foto's"
   },
-  "reviews": {
-    "title": "Wat gasten zeggen",
-    "items": [
-      {
-        "quote": "Na één avond in de sauna waren we de weg terug alweer vergeten.",
-        "author": "Maaike & Bram · oktober"
-      },
-      {
-        "quote": "Met de hond zo het bos in, en 's avonds koken in die keuken. Precies wat we zochten.",
-        "author": "Familie de Wit · maart"
-      },
-      {
-        "quote": "Stil, warm en tot in de details verzorgd. We hebben meteen opnieuw geboekt.",
-        "author": "Ineke · januari"
-      }
-    ],
-    "note": "Voorbeeldteksten — vervang ze door echte beoordelingen voordat de site live gaat."
-  },
   "cta": {
     "title": "Kijk wanneer Banya 163 vrij is",
     "text": "De beschikbaarheid is altijd actueel. Blijf je een lang weekend, een midweek of een hele week? Je boekt vanaf 2 nachten en kiest zelf je aankomst- en vertrekdag.",
