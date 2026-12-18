@@ -13,11 +13,13 @@ eleventyComputed:
   <section id="boeken" class="smoobu-box" style="margin-top: 40px;">
     <h2 id="kalender">{{ d.calendar_title }}</h2>
     <div class="smoobu-calendar">{% include "smoobu-kalender.njk" %}</div>
-    <p class="small-note">Groen: beschikbaar · Rood: bezet · Tweekleurig: wisseldag. Controleer je verblijf in het boekformulier.</p>
-    <h3 class="smoobu-book-heading">{{ d.booking_title }}</h3>
+    <p class="small-note">Groen: beschikbaar · Rood: bezet · Tweekleurig: wisseldag. Klik op je aankomstdag en daarna op je vertrekdag, dan zie je meteen de prijs in het boekformulier.</p>
+    <p id="kalender-keuze" class="kalender-keuze" aria-live="polite" hidden></p>
+    <h3 id="direct-boeken" class="smoobu-book-heading">{{ d.booking_title }}</h3>
     <p class="muted" style="font-size: 15px; margin-bottom: 22px;">{{ d.calendar_text }}</p>
     <div class="smoobu-frame">{% include "smoobu-boeken.njk" %}</div>
     <p class="small-note smoobu-book-link">Laadt het formulier niet? <a href="https://booking.smoobu.com/9A1880556">Open de boekingspagina van Smoobu</a>.</p>
+    <script src="/js/kalender-klik.js" defer></script>
   </section>
 
   <section class="block-sm split" style="gap: 40px;">

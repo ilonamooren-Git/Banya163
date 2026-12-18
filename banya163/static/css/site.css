@@ -202,6 +202,19 @@ textarea.input { border-radius: var(--radius-md); resize: vertical; min-height: 
   background-color: #3b3a36 !important;
 }
 .smoobu-calendar .singleCalendarWidget :is(.btn-prev, .btn-next) img { filter: invert(1); }
+/* klikbare kalender (static/js/kalender-klik.js) */
+.smoobu-calendar .singleCalendarWidget tbody td.kk-pick { cursor: pointer; }
+.smoobu-calendar .singleCalendarWidget tbody td.kk-pick:hover,
+.smoobu-calendar .singleCalendarWidget tbody td.kk-pick:focus-visible { outline: 2px solid var(--color-accent) !important; outline-offset: -2px; }
+.smoobu-calendar .multiCalendarWidget .singleCalendarWidget tbody td:is(.kk-start, .kk-end) {
+  background: var(--color-accent) !important; color: #fff !important; font-weight: 600;
+}
+.smoobu-calendar .multiCalendarWidget .singleCalendarWidget tbody td.kk-range {
+  background: var(--color-accent-100) !important; color: var(--color-accent-800) !important;
+}
+.smoobu-calendar .singleCalendarWidget tbody td.kk-past { opacity: .4; }
+.kalender-keuze { margin: 14px 0 0; padding: 12px 16px; border-radius: var(--radius-md); background: var(--color-accent-100); font-size: 15px; }
+.kalender-keuze button { margin-left: 6px; background: none; border: 0; padding: 0; font: inherit; color: var(--color-accent-700); text-decoration: underline; cursor: pointer; }
 .smoobu-book-heading { font-size: 22px; margin-top: 28px; }
 .smoobu-frame { border-radius: var(--radius-md); overflow: hidden; background: #fff; }
 .smoobu-frame iframe { width: 100% !important; border: 0; }
