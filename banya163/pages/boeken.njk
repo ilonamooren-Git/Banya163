@@ -24,17 +24,11 @@ eleventyComputed:
 
   <section class="block-sm split" style="gap: 40px;">
     <div>
-      <h2 style="font-size: 30px; margin-bottom: 16px;">{{ d.rates_title }}</h2>
-      <table class="table">
-        <thead><tr><th>Periode</th><th class="r">Per nacht</th></tr></thead>
-        <tbody>{% for r in d.rates %}<tr><td>{{ r.period }}</td><td class="r">{{ r.price }}</td></tr>{% endfor %}</tbody>
-      </table>
-      <p class="small-note" style="margin-top: 12px;">{{ d.rates_note }}</p>
-    </div>
-    <div>
       <h2 style="font-size: 30px; margin-bottom: 16px;">{{ d.included_title }}</h2>
       <ul class="bullets" style="margin-top: 0;">{% for i in d.included %}<li>{{ i }}</li>{% endfor %}</ul>
-      <h3 style="font-size: 22px; margin: 28px 0 10px;">{{ d.extras_title }}</h3>
+    </div>
+    <div>
+      <h2 style="font-size: 30px; margin-bottom: 16px;">{{ d.extras_title }}</h2>
       <ul class="bullets orange" style="margin-top: 0; color: var(--color-neutral-800);">{% for i in d.extras %}<li>{{ i }}</li>{% endfor %}</ul>
     </div>
   </section>
