@@ -1,38 +1,42 @@
 {
-  "title": "De Groote Peel",
-  "intro": "Nationaal Park De Groote Peel ligt op wandelafstand: hoogveen, vennen, knuppelpaden en vogels. Bij zonsopkomst hangt de mist er nog laag over het water.",
-  "hero_image": "/images/groote-peel.jpg",
+  "title": "Omgeving & De Groote Peel",
+  "intro": "Nationaal Park De Groote Peel ligt letterlijk om de hoek: een uitgestrekt landschap van hoogveen, stille vennen en smalle knuppelpaden. Zet je wekker een keer vroeg, bij zonsopkomst hangt de mist nog laag over het water en heb je het gebied bijna voor jezelf.",
+  "hero_image": "/images/Groote Peel © Ron van den Elsen-JPEG_Website.jpg",
   "hero_alt": "De Groote Peel",
   "activities": [
     {
       "title": "Wandelen",
-      "text": "Vanaf de tuin het bospad op. Routes van drie tot vijftien kilometer, grotendeels over knuppelpaden."
+      "text": "Vanuit de tuin stap je zo het bospad op. Er liggen verschillende routes voor je klaar, waarvan een groot deel over de bekende houten knuppelpaden door het veen."
     },
     {
       "title": "Fietsen",
-      "text": "Knooppuntenroutes door de Peel en de dorpen eromheen. Fietsen zijn in de buurt te huur."
+      "text": "Ontdek de Peel en de omliggende dorpen via het uitgebreide fietsknooppuntennetwerk. Geen eigen fietsen mee? In de buurt kun je ze eenvoudig huren."
     },
     {
       "title": "Vogels kijken",
-      "text": "In het najaar trekken kraanvogels over. Een verrekijker ligt in de kast."
+      "text": "De Groote Peel is een waar vogelparadijs. Van zeldzame watervogels tot de kraanvogels die hier in het najaar overtrekken: er valt het hele jaar door iets te zien."
     },
     {
       "title": "Eten in de buurt",
-      "text": "Een paar goede adressen in de dorpen; onze tips liggen voor je klaar in het gastenboek."
+      "text": "Geen zin om te koken? In de dorpen rondom Meijel zitten fijne restaurants en terrasjes. Onze persoonlijke favorieten hebben we voor je verzameld in het gastenboek."
     }
   ],
   "guestbook": {
     "title": "Het gastenboek",
-    "text": "In het huisje ligt een gastenboek met praktische uitleg over alles in en rondom het huisje, en met uitgebreide tips: een goed restaurant, een mooie wandelroute of andere activiteiten in de buurt."
+    "text": "Op tafel ligt ons gastenboek voor je klaar. Daarin vind je niet alleen handige uitleg over alles in en rond het huisje, maar ook al onze favoriete tips voor de omgeving: van een goed restaurant en de mooiste wandelroutes tot leuke uitjes tijdens je verblijf."
   },
   "images": [
     {
-      "image": "",
+      "image": "/images/DSC06598.jpg",
       "alt": "Knuppelpad"
     },
     {
-      "image": "",
+      "image": "/images/Vlonderpad-Natuur-Groote-Peel-Zomer-2023-EA (22)_1.jpg",
       "alt": "Ven of heide"
+    },
+    {
+      "image": "/images/MH5D2888.jpg",
+      "alt": "knuppelpad peel"
     }
   ]
 }
