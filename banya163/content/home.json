@@ -3,7 +3,7 @@
     "label": "Boshuisje · Wellness · De Groote Peel",
     "title": "Onthaasten tussen de bomen",
     "text": "Een houten boshuisje voor vier, compleet met barrelsauna, hottub en een bostuin die direct aansluit op het wandelpad richting het bos. En ja: je hond mag net zo hard meegenieten.",
-    "image": "/images/22.png",
+    "image": "/images/homepage-banner.jpeg",
     "image_alt": "De veranda in de avond",
     "button_primary": "Bekijk beschikbaarheid",
     "button_secondary": "Ontdek het huisje"
@@ -32,7 +32,7 @@
   ],
   "intro": {
     "title": "Welkom in Banya 163",
-    "text": "Banya 163 ligt op een rustig park aan de rand van De Groote Peel. Hier draait alles om hout, warmte en stilte: de pelletkachel die ’s avonds aangenaam gloeit, een veranda om de dag op af te sluiten en een tuin waarvandaan je zo het bospad op loopt.\n\nWe hebben het huisje precies zo ingericht als we het zelf graag zouden vinden tijdens een weekend weg. Een fijne keuken om uitgebreid te koken, een barrelsauna en hottub voor de late uurtjes, en vooral genoeg plekken om even helemaal niets te hoeven.",
+    "text": "Banya 163 ligt op een rustig park aan de rand van De Groote Peel. Hier draait alles om ontspanning, warmte en stilte: de pelletkachel die ’s avonds aangenaam knispert, een veranda om de dag op af te sluiten en een tuin waarvandaan je zo het bospad op loopt.\n\nWe hebben van Banya 163 de plek gemaakt waar we zelf ook het allerliefst naartoe gaan om op te laden. Een fijne keuken om uitgebreid te koken, een barrelsauna en hottub voor de late uurtjes, en vooral genoeg plekjes om even helemaal niets te hoeven.",
     "tags": [
       "Natuur",
       "Wellness",
@@ -49,16 +49,16 @@
     "cards": [
       {
         "title": "Sauna & hottub",
-        "text": "Stook de barrelsauna op en zak daarna weg in de warme hottub. Tussendoor afkoelen in de frisse buitenlucht, met alleen de bomen als publiek.",
+        "text": "Stook de barrelsauna op of zak weg in de warme hottub. Tussendoor afkoelen in de frisse buitenlucht, met alleen de bomen als publiek.",
         "image": "/images/24.png",
         "image_alt": "Barrelsauna in de avond",
         "link_text": "Naar wellness & tuin →",
         "link": "/wellness/"
       },
       {
-        "title": "Luxe keuken",
-        "text": "Een royale SMEG-oven, scherp kookgerei en alle ruimte om samen te kokkerellen. Even boodschappen doen in Meijel, en de rest van de avond gaat vanzelf langzaam.",
-        "image": "/images/Keuken-met-SMEG.jpeg",
+        "title": "Knusse keuken",
+        "text": "’s Avonds koken op het grote inductiefornuis terwijl de oven zijn werk doet, ’s ochtends nog even in je pyjama met een zelfgemaakte cappuccino. Alles wat je nodig hebt, staat al voor je klaar.",
+        "image": "/images/Keuken-aangepast.jpeg",
         "image_alt": "De SMEG-keuken",
         "link_text": "Naar het huisje →",
         "link": "/het-huisje/"
