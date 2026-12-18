@@ -27,7 +27,7 @@
       "price": "€ 000"
     }
   ],
-  "rates_note": "Indicatie per nacht. Smoobu toont de actuele prijs bij de gekozen datums.",
+  "rates_note": "Actuele tarieven zijn zichtbaar op de gekozen data",
   "included_title": "Inbegrepen",
   "included": [
     "Beddengoed, hand- en saunadoeken",
@@ -39,11 +39,11 @@
   ],
   "extras_title": "Bijkomend",
   "extras": [
-    "Huisdier — € 17,50 per verblijf",
-    "Toeristenbelasting — € 0,00 p.p.p.n."
+    "Huisdier - € 17,50 per verblijf",
+    "Laadpaal - € 15,00 per verblijf (optioneel)"
   ],
   "checkin": "Vanaf 15:00 uur",
-  "checkout": "Tot 10:30 uur",
+  "checkout": "Tot 11:00 uur",
   "checkout_note": "Later uitchecken kan in overleg, bij beschikbaarheid.",
   "min_stay": "2 nachten"
 }
