@@ -1,38 +1,38 @@
 {
   "title": "Wellness & tuin",
-  "intro": "De tuin is het tweede huis. Een barrelsauna tussen de struiken, een hottub op een warmtepomp, en genoeg hoeken om te verdwijnen met een boek.",
-  "hero_image": "/images/hottub-avond.jpg",
+  "intro": "Buiten gaat het genieten gewoon verder. Een houten barrelsauna tussen het groen, een heerlijk warme hottub en genoeg rustige plekjes om met een goed boek te verdwijnen of gewoon van de rust te genieten.",
+  "hero_image": "/images/25.png",
   "hero_alt": "Hottub in de avond",
   "sauna": {
     "title": "Barrelsauna",
-    "text": "Een houten barrelsauna met zicht op de tuin. Wij zetten hem voor je aan de dag van aankomst; daarna stook je zelf op wanneer je wilt.",
-    "image": "/images/barrelsauna.jpg",
+    "text": "Een houten barrelsauna met uitzicht op de tuin. Hij werkt op een elektrische kachel en is in ongeveer 30 tot 45 minuten op temperatuur, je zet hem dus gewoon aan wanneer je er zin in hebt. Even zweten, afkoelen in de frisse boslucht en daarna helemaal ontspannen weer naar binnen.",
+    "image": "/images/12.png",
     "image_alt": "Barrelsauna"
   },
   "hottub": {
     "title": "Hottub",
-    "text": "De hottub staat op het terras achter het huisje en wordt verwarmd op basis van een warmtepomp. Opwarmen duurt een paar uur, dus zet hem 's ochtends aan en zak er 's avonds in, onder de sterren.\n\nWe hadden de beleving graag compleet gemaakt met een houtgestookte hottub, maar vanwege de veiligheid en de droogte in de zomermaanden is dat onverantwoord en op het park niet toegestaan.",
-    "image": "",
+    "text": "Op het terras achter het huisje staat de hottub, verwarmd door een warmtepomp. Hij staat standaard op een aangename temperatuur, dus je stapt er zo in, of dat nu na een lange boswandeling is of ’s avonds onder de sterren.\n\nEen houtgestookte hottub had misschien nog nostalgischer gevoeld, maar vanwege de veiligheid en de droogte in de zomer is open vuur op het park niet toegestaan. Het voordeel voor jou: geen gedoe met hout, en altijd een fijn warm bad dat klaarstaat.",
+    "image": "/images/24.png",
     "image_alt": "Hottub van dichtbij"
   },
   "bbq": {
     "title": "Elektrische BBQ",
-    "text": "In de tuin staat een elektrische BBQ klaar. Ook hier geldt de veiligheid op het park: barbecueën op kolen is helaas niet toegestaan."
+    "text": "Zin om lekker buiten te eten? In de tuin staat een elektrische BBQ voor je klaar. Vanwege de brandveiligheid in het bos is barbecueën op houtskool op het park niet toegestaan, met de elektrische variant grill je net zo lekker, maar dan zonder rook en risico."
   },
   "garden": {
     "title": "De bostuin",
-    "text": "Aangelegd met vaste planten, grassen en veel schaduw. Achterin staat een hek dat uitkomt op het bospad — je bent binnen een minuut tussen de bomen.",
+    "text": "De bostuin is ingericht als een verlengstuk van het huisje: weelderig groen met vaste planten, siergrassen en fijne schaduwplekken voor warme dagen. Pluk wat verse kruiden voor in de keuken, zak weg in de loungehoek op het terras of zoek een rustig plekje op met een goed boek.\n\nAan de voorkant is de tuin volledig omheind, terwijl de achterzijde open en natuurlijk grenst aan de bosrand. Vanuit de tuin loop je zo het bospad op, binnen een minuut wandel je midden tussen de bomen richting De Groote Peel.",
     "images": [
       {
-        "image": "/images/bostuin.jpg",
+        "image": "/images/16.png",
         "alt": "De tuin"
       },
       {
-        "image": "",
+        "image": "/images/IMG_2392.jpg",
         "alt": "Terras / loungehoek"
       },
       {
-        "image": "",
+        "image": "/images/14.png",
         "alt": "Het hek naar het bospad"
       }
     ]
