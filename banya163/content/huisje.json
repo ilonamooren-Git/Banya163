@@ -1,50 +1,49 @@
 {
   "title": "Het huisje",
-  "intro": "Helemaal van hout, ingericht voor vier personen. Licht, warm en zonder ruis: geen televisie op de voorgrond, wel een pelletkachel, boeken en uitzicht op de tuin.",
-  "hero_image": "/images/veranda-avond.jpg",
+  "intro": "Helemaal van hout, ingericht voor vier personen. Licht, warm en zonder onnodige prikkels: in de woonkamer vind je geen tv, maar wel een pelletkachel, boeken en uitzicht op de tuin. Toch zin in een film of serie? In de slaapkamer hangt een televisie klaar.",
+  "hero_image": "/images/23.png",
   "hero_alt": "Vooraanzicht van het huisje",
   "sleep": {
     "title": "Slapen",
-    "text": "Twee slaapkamers: één met een tweepersoonsbed, één met twee eenpersoonsbedden. Bedden zijn bij aankomst opgemaakt met linnen beddengoed. De badkamer heeft een douche.",
+    "text": "In de twee slaapkamers vind je een ruim tweepersoonsbed en twee eenpersoonsbedden. Bij aankomst zijn de bedden al voor je opgemaakt. De badkamer heeft een fijne douche en toilet, handdoeken liggen natuurlijk voor je klaar.",
     "items": [
-      "Slaapkamer 1 — tweepersoonsbed",
-      "Slaapkamer 2 — twee eenpersoonsbedden",
+      "Slaapkamer 1 - tweepersoonsbed",
+      "Slaapkamer 2 - twee eenpersoonsbedden",
       "Badkamer met douche",
-      "Beddengoed, handdoeken en badjassen inbegrepen"
+      "Beddengoed, handdoeken en saunahanddoeken inbegrepen"
     ],
-    "image_1": "",
+    "image_1": "/images/slaapkamer1.jpeg",
     "image_1_alt": "Slaapkamer 1",
-    "image_2": "",
+    "image_2": "/images/33.jpeg",
     "image_2_alt": "Slaapkamer 2"
   },
   "kitchen": {
     "title": "De keuken",
-    "text": "Een luxe keuken met een grote SMEG-oven, inductie, vaatwasser en alles wat je nodig hebt om echt te koken. Verse kruiden pluk je in de tuin en de voorraadpotten vullen we geregeld bij met pasta, rijst en meer. Verse eieren haal je bij de boer verderop.\n\nEr staat een Nespresso-apparaat met melkopschuimer klaar, inclusief een standaard aantal cupjes. Eten doe je aan de houten tafel binnen, of buiten op de veranda als het weer meewerkt.",
+    "text": "Een knusse keuken met een grote SMEG-oven, inductie en alles wat je nodig hebt om echt de tijd te nemen voor het koken. Verse kruiden pluk je zo uit de tuin, in de voorraadpotten vind je vaak al pasta en rijst.\n\nVoor een rustige start van de dag staat er een Nespresso-apparaat met melkopschuimer klaar, inclusief een paar cupjes voor de eerste kopjes. Eten doe je gezellig aan de houten tafel binnen of buiten op de veranda zodra het weer meewerkt.",
     "tags": [
-      "SMEG-oven",
-      "Inductie",
-      "Vaatwasser",
+      "oven",
+      "Inductie kookplaat",
       "Nespresso + melkopschuimer",
       "Verse kruiden uit de tuin",
       "Eettafel voor 4"
     ],
-    "image": "",
+    "image": "/images/Keuken-aangepast.jpeg",
     "image_alt": "De keuken met SMEG-oven"
   },
   "inside": {
     "title": "Binnen",
-    "text": "De woonkamer draait om de pelletkachel. Zitbank, leesstoel, wifi en genoeg dekentjes. Het is een echt houten huisje: knus en warm ingericht, en het kraakt en piept af en toe. Naast de pelletkachel is er een airco om te koelen én te verwarmen.",
+    "text": "Het hart van de woonkamer is de pelletkachel. Nestel je op de bank of in de fauteuil, trek een zacht dekentje over je heen en kom bij. Er zijn tijdschriften, boeken en spelletjes aanwezig om je mee te vermaken.\n\nHet is een echt houten huisje: knus en warm ingericht, en ja, het kraakt en piept af en toe. Dat hoort bij de charme. Naast de pelletkachel is er ook een airco die zowel koelt op warme zomerdagen als extra verwarmt als het fris is.",
     "images": [
       {
-        "image": "",
+        "image": "/images/4.png",
         "alt": "Woonkamer"
       },
       {
-        "image": "",
+        "image": "/images/2.png",
         "alt": "Pelletkachel"
       },
       {
-        "image": "",
+        "image": "/images/twee-slaapkamer.jpeg",
         "alt": "Badkamer"
       }
     ]
