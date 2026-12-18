@@ -62,8 +62,7 @@ permalink: /
     </div>
   </section>
 
-  <section class="sec split center" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
-    <div style="height: 320px;">{{ photo(h.about.image, h.about.image_alt) }}</div>
+  <section class="sec">
     <div class="measure">
       <h2 class="h2" style="margin-bottom: 16px;">{{ h.about.title }}</h2>
       {{ h.about.text | paras | safe }}

@@ -98,8 +98,6 @@ content:
         fields:
           - { name: title, label: Titel, type: string }
           - { name: text, label: Tekst, type: text }
-          - { name: image, label: Foto, type: image }
-          - { name: image_alt, label: Omschrijving foto, type: string }
       - name: mood
         label: Sfeer
         type: object
