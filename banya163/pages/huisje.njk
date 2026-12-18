@@ -29,7 +29,7 @@ eleventyComputed:
     <div>
       <h2 class="h2-page">{{ d.kitchen.title }}</h2>
       <div class="measure">{{ d.kitchen.text | paras | safe }}</div>
-      <div class="tags">{% for t in d.kitchen.tags %}<span class="tag tag-neutral">{{ t }}</span>{% endfor %}</div>
+      <div class="tags kitchen-tags">{% for t in d.kitchen.tags %}<span class="tag tag-neutral">{{ t }}</span>{% endfor %}</div>
     </div>
   </section>
 
