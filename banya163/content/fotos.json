@@ -3,37 +3,37 @@
   "intro": "Het huisje, de tuin en de omgeving.",
   "photos": [
     {
-      "image": "/images/veranda-avond.jpg",
+      "image": "/images/16.png",
       "alt": "Banya 163",
       "wide": true
     },
     {
-      "image": "/images/hottub-avond.jpg",
+      "image": "/images/WhatsApp Image 2026-12-14 at 22.53.47 (1).jpeg",
       "alt": "Hottub in de avond",
       "wide": false
     },
     {
-      "image": "/images/barrelsauna.jpg",
+      "image": "/images/WhatsApp Image 2026-12-14 at 22.53.47.jpeg",
       "alt": "Barrelsauna",
       "wide": false
     },
     {
-      "image": "/images/bostuin.jpg",
+      "image": "/images/homepage-banner.jpeg",
       "alt": "De bostuin",
       "wide": false
     },
     {
-      "image": "",
+      "image": "/images/WhatsApp Image 2026-12-14 at 22.53.47 (3).jpeg",
       "alt": "Keuken",
       "wide": false
     },
     {
-      "image": "",
+      "image": "/images/1.png",
       "alt": "Slaapkamer",
       "wide": false
     },
     {
-      "image": "",
+      "image": "/images/4.png",
       "alt": "Woonkamer",
       "wide": false
     },
@@ -43,7 +43,7 @@
       "wide": true
     },
     {
-      "image": "",
+      "image": "/images/7.png",
       "alt": "Hond in de tuin",
       "wide": false
     }
