@@ -4,30 +4,6 @@
   "calendar_title": "Beschikbaarheid & boeken",
   "calendar_text": "Kies hieronder je aankomst- en vertrekdatum om de beschikbaarheid en actuele prijs te bekijken.",
   "booking_title": "Direct boeken",
-  "rates_title": "Tarieven",
-  "rates": [
-    {
-      "period": "Laagseizoen",
-      "price": "€ 000"
-    },
-    {
-      "period": "Midseizoen",
-      "price": "€ 000"
-    },
-    {
-      "period": "Hoogseizoen & feestdagen",
-      "price": "€ 000"
-    },
-    {
-      "period": "Weekend (2 nachten)",
-      "price": "€ 000"
-    },
-    {
-      "period": "Midweek (4 nachten)",
-      "price": "€ 000"
-    }
-  ],
-  "rates_note": "Actuele tarieven zijn zichtbaar op de gekozen data",
   "included_title": "Inbegrepen",
   "included": [
     "Beddengoed, hand- en saunadoeken",

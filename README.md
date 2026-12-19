@@ -22,7 +22,7 @@ Statische site (Eleventy) met Pages CMS voor teksten en foto's, gehost op Netlif
 
 - Kalender: `_includes/smoobu-kalender.njk` (staat erin).
 - Boekformulier: `_includes/smoobu-boeken.njk` — vervang de inhoud door de code uit Smoobu (*Booking Engine → Embed in Website*).
-- Prijzen, beschikbaarheid en minimaal verblijf beheer je in Smoobu; de tarieventabel op de site is alleen een indicatie.
+- Prijzen, beschikbaarheid en minimaal verblijf beheer je in Smoobu; de gast ziet de actuele prijs in het boekformulier zodra hij datums kiest.
 
 ## Lokaal bekijken (optioneel)
 
