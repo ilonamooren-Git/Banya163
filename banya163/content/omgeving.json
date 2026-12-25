@@ -67,7 +67,7 @@
         ]
       },
       {
-        "title": "Als het regent",
+        "title": "Als het geen tuinweer is",
         "items": [
           {
             "title": "DOK6 Cinema",
@@ -86,12 +86,6 @@
             "text": "Ga naar Roermond of Venlo om te winkelen en ergens neer te strijken voor koffie of lunch.",
             "link_text": "",
             "link": ""
-          },
-          {
-            "title": "Museum Klok & Peel",
-            "text": "In Asten, over klokken en het leven in de Peel.",
-            "link_text": "Naar het museum",
-            "link": "https://museumklokenpeel.nl/"
           },
           {
             "title": "Snuffelen bij ONA",
