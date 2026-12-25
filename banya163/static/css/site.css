@@ -164,6 +164,26 @@ textarea.input { border-radius: var(--radius-md); resize: vertical; min-height: 
 .cta h2 { font-size: clamp(28px, 3.6vw, 40px); margin: 0 0 12px; }
 .cta p { max-width: 48ch; margin: 0 auto 26px; }
 
+/* — omgeving — */
+.area-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 64px; }
+.area-list h2 { font-size: 26px; }
+.area-list p { margin: 0; max-width: 52ch; color: var(--color-neutral-800); }
+.tips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.tips-col { background: var(--color-accent-100); border-radius: var(--radius-lg); padding: 36px 40px 40px; }
+.tips-col + .tips-col { background: var(--color-accent-2-200); }
+.tips-col h3 { font-size: 28px; margin: 0 0 24px; }
+.tips-col article + article { margin-top: 22px; }
+.tips-col h4 { font-family: var(--font-body); font-size: 17px; font-weight: 600; line-height: 1.4; letter-spacing: 0; margin: 0 0 2px; }
+.tips-col p { margin: 0; max-width: 48ch; color: var(--color-neutral-800); }
+.tips-col a { display: inline-block; margin-top: 4px; font-weight: 500; color: var(--color-accent-800); text-decoration: underline; }
+.area-photos > div { height: 300px; }
+.area-book { max-width: 58ch; }
+@media (max-width: 760px) {
+  .area-list, .tips { grid-template-columns: 1fr; }
+  .area-list { gap: 28px; }
+  .tips-col { padding: 28px 22px 30px; }
+}
+
 /* — boeken — */
 .smoobu-box { background: var(--color-neutral-100); border-radius: var(--radius-lg); padding: 32px; box-shadow: var(--shadow-sm); }
 .smoobu-box h2 { font-size: 26px; margin: 0 0 6px; }

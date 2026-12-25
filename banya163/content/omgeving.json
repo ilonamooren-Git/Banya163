@@ -18,12 +18,76 @@
     },
     {
       "title": "Eten in de buurt",
-      "text": "Geen zin om te koken? In de dorpen rondom Meijel zitten fijne restaurants en terrasjes. Onze persoonlijke favorieten hebben we voor je verzameld in het gastenboek."
+      "text": "Geen zin om te koken? In de dorpen rondom Meijel zitten fijne restaurants en terrasjes. Onze persoonlijke favorieten hebben we voor je verzameld in het huisboek."
     }
   ],
+  "tips": {
+    "title": "Erop uit",
+    "intro": "",
+    "groups": [
+      {
+        "title": "Als de zon schijnt",
+        "items": [
+          {
+            "title": "Kraanvogels kijken",
+            "text": "Ga in het voor- of najaar tegen de schemering naar De Groote Peel voor de kraanvogels. Wandelen mag tot zonsondergang, en tijdens de vogeltrek is een deel van het gebied afgesloten.",
+            "link_text": "Kijk wat er open is",
+            "link": "https://www.staatsbosbeheer.nl/uit-in-de-natuur/locaties/de-pelen/toegankelijkheid"
+          },
+          {
+            "title": "Zwemmen",
+            "text": "Dat kan bij De Schatberg in Sevenum of De Leistert in Roggel. Kijk vooraf of ze open zijn voor daggasten, vooral in de zomervakantie.",
+            "link_text": "Zwemmen bij De Leistert",
+            "link": "https://www.dagjedeleistert.nl/subtropisch-zwembad"
+          },
+          {
+            "title": "Toverland",
+            "text": "Met kinderen is Toverland in Sevenum een dag uit. Honden mogen er niet mee naar binnen.",
+            "link_text": "Naar Toverland",
+            "link": "https://www.toverland.com/"
+          },
+          {
+            "title": "Panningen",
+            "text": "Een gezellig centrum rond de Markt en de Kerkstraat, met op woensdag markt.",
+            "link_text": "",
+            "link": ""
+          }
+        ]
+      },
+      {
+        "title": "Als het regent",
+        "items": [
+          {
+            "title": "DOK6 Cinema",
+            "text": "Raadhuisplein 6 in Panningen. Een servicebioscoop: ze brengen je drankje tijdens de film aan je stoel.",
+            "link_text": "Bekijk de films",
+            "link": "https://www.dok6cinema.eu/"
+          },
+          {
+            "title": "Museum Klok & Peel",
+            "text": "In Asten, over klokken en het leven in de Peel.",
+            "link_text": "Naar het museum",
+            "link": "https://museumklokenpeel.nl/"
+          },
+          {
+            "title": "Snuffelen bij ONA",
+            "text": "Kringloopwinkel ONA, Industrielaan 8 in Asten. Groot, en je vindt er altijd iets.",
+            "link_text": "",
+            "link": ""
+          },
+          {
+            "title": "De sauna",
+            "text": "Die is op zijn best als de regen op het dak tikt.",
+            "link_text": "Wellness & tuin",
+            "link": "/wellness/"
+          }
+        ]
+      }
+    ]
+  },
   "guestbook": {
-    "title": "Het gastenboek",
-    "text": "Op tafel ligt ons gastenboek voor je klaar. Daarin vind je niet alleen handige uitleg over alles in en rond het huisje, maar ook al onze favoriete tips voor de omgeving: van een goed restaurant en de mooiste wandelroutes tot leuke uitjes tijdens je verblijf."
+    "title": "Het huisboek",
+    "text": "Op tafel ligt ons huisboek voor je klaar. Daarin lees je hoe alles in en rond het huisje werkt en welke restaurants in de buurt wij graag aanraden."
   },
   "images": [
     {

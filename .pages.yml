@@ -240,8 +240,29 @@ content:
         fields:
           - { name: title, label: Titel, type: string }
           - { name: text, label: Tekst, type: text }
+      - name: tips
+        label: Erop uit (tips)
+        type: object
+        fields:
+          - { name: title, label: Titel, type: string }
+          - { name: intro, label: Intro (leeg = weg), type: text }
+          - name: groups
+            label: Kolommen
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Titel, type: string }
+              - name: items
+                label: Tips
+                type: object
+                list: true
+                fields:
+                  - { name: title, label: Naam, type: string }
+                  - { name: text, label: Tekst, type: text }
+                  - { name: link_text, label: Linktekst (leeg = geen link), type: string }
+                  - { name: link, label: Link, type: string }
       - name: guestbook
-        label: Gastenboek
+        label: Huisboek
         type: object
         fields:
           - { name: title, label: Titel, type: string }
