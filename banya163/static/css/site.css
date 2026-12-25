@@ -170,7 +170,7 @@ textarea.input { border-radius: var(--radius-md); resize: vertical; min-height: 
 .area-list p { margin: 0; max-width: 52ch; color: var(--color-neutral-800); }
 .tips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .tips-col { background: var(--color-accent-100); border-radius: var(--radius-lg); padding: 36px 40px 40px; }
-.tips-col + .tips-col { background: var(--color-accent-2-200); }
+.tips-col + .tips-col { background: var(--color-neutral-100); }
 .tips-col h3 { font-size: 28px; margin: 0 0 24px; }
 .tips-col article + article { margin-top: 22px; }
 .tips-col h4 { font-family: var(--font-body); font-size: 17px; font-weight: 600; line-height: 1.4; letter-spacing: 0; margin: 0 0 2px; }
