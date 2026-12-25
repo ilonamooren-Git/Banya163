@@ -261,12 +261,6 @@ content:
                   - { name: text, label: Tekst, type: text }
                   - { name: link_text, label: Linktekst (leeg = geen link), type: string }
                   - { name: link, label: Link, type: string }
-      - name: guestbook
-        label: Huisboek
-        type: object
-        fields:
-          - { name: title, label: Titel, type: string }
-          - { name: text, label: Tekst, type: text }
       - name: images
         label: Foto's
         type: object

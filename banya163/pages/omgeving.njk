@@ -45,9 +45,4 @@ eleventyComputed:
   <section class="block grid-photos area-photos">
     {%- for m in d.images %}<div>{{ photo(m.image, m.alt) }}</div>{% endfor %}
   </section>
-
-  <section class="block-sm area-book">
-    <h2 class="h2-page">{{ d.guestbook.title }}</h2>
-    <p>{{ d.guestbook.text }}</p>
-  </section>
 </main>
