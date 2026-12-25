@@ -41,6 +41,18 @@
             "link": "https://www.dagjedeleistert.nl/subtropisch-zwembad"
           },
           {
+            "title": "Varen op de Maas",
+            "text": "Huur een sloep in Kessel, aan de voet van Kasteel de Keverberg. Een vaarbewijs heb je niet nodig.",
+            "link_text": "Sloep huren",
+            "link": "https://www.sloepverhuurlimburg.nl/"
+          },
+          {
+            "title": "Met een Trabant door de Peel",
+            "text": "Je start in Meijel en toert zo'n drie uur zelf door het landschap. Reserveer vooraf; de bestuurder moet minimaal 24 zijn.",
+            "link_text": "Bekijk de Trabanttocht",
+            "link": "https://www.trabantindepeel.nl/arrangementen"
+          },
+          {
             "title": "Toverland",
             "text": "Met kinderen is Toverland in Sevenum een dag uit. Honden mogen er niet mee naar binnen.",
             "link_text": "Naar Toverland",
@@ -62,6 +74,18 @@
             "text": "Raadhuisplein 6 in Panningen. Een servicebioscoop: ze brengen je drankje tijdens de film aan je stoel.",
             "link_text": "Bekijk de films",
             "link": "https://www.dok6cinema.eu/"
+          },
+          {
+            "title": "Outlet Roermond",
+            "text": "Een middag winkelen bij Designer Outlet Roermond. Je hond mag aangelijnd mee, al laten niet alle winkels en restaurants honden toe.",
+            "link_text": "Openingstijden van de outlet",
+            "link": "https://www.mcarthurglen.com/nl/outlets/nl/designer-outlet-roermond/route/"
+          },
+          {
+            "title": "De stad in",
+            "text": "Ga naar Roermond of Venlo om te winkelen en ergens neer te strijken voor koffie of lunch.",
+            "link_text": "",
+            "link": ""
           },
           {
             "title": "Museum Klok & Peel",
